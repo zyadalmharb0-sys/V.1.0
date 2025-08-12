@@ -1,0 +1,182 @@
+import React from "react";
+
+// Vexor - Single file React component
+// TailwindCSS classes are used for styling (no import required here).
+// Default export: <VexorSite />
+
+export default function VexorSite() {
+  return (
+    <div className="min-h-screen bg-gray-50 text-gray-900 antialiased">
+      {/* Navbar */}
+      <header className="bg-white shadow-sm sticky top-0 z-30">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between h-16">
+            <div className="flex items-center gap-4">
+              <div className="flex-shrink-0 text-2xl font-extrabold text-indigo-600">VEXOR</div>
+              <nav className="hidden md:flex gap-6 text-sm font-medium text-gray-600">
+                <a href="#about" className="hover:text-gray-900">عن المشروع</a>
+                <a href="#features" className="hover:text-gray-900">المزايا</a>
+                <a href="#team" className="hover:text-gray-900">الفريق</a>
+                <a href="#contact" className="hover:text-gray-900">تواصل</a>
+              </nav>
+            </div>
+            <div className="flex items-center gap-3">
+              <a href="#contact" className="hidden sm:inline-block px-4 py-2 rounded-lg bg-indigo-600 text-white text-sm font-semibold shadow">اطلب العرض</a>
+              <button className="md:hidden p-2 rounded-md bg-gray-100">☰</button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      {/* Hero */}
+      <main>
+        <section className="bg-gradient-to-b from-white to-gray-50">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 md:py-28 flex flex-col md:flex-row items-center gap-12">
+            <div className="flex-1">
+              <h1 className="text-4xl sm:text-5xl font-extrabold leading-tight">فيكسور — استوديو الألعاب القوي</h1>
+              <p className="mt-4 text-lg text-gray-700">نص موجز يشرح الرؤية: ألعاب قصصية قوية، تجربة لعب واقعية، ومشاعر تبقى بعد الإنتهاء. منصة لعرض المشاريع، التواصل مع مطورين ومستثمرين، وبيع ألعاب الاستوديو.</p>
+
+              <div className="mt-6 flex gap-3">
+                <a href="#features" className="px-5 py-3 rounded-lg bg-indigo-600 text-white font-semibold">شاهد المزايا</a>
+                <a href="#contact" className="px-5 py-3 rounded-lg border border-gray-200 text-gray-800">تواصل معنا</a>
+              </div>
+
+              <ul className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm text-gray-600">
+                <li>• محرك اللعبة: Unity (2D/3D)</li>
+                <li>• نوع الألعاب: قصصية، أكشن، شبه خطي</li>
+                <li>• خطة الإصدار: ألعاب تجريبية صغيرة ثم "Big Bang"</li>
+                <li>• اسم الاستوديو: VEXOR</li>
+              </ul>
+            </div>
+
+            <div className="flex-1 max-w-md w-full">
+              <div className="rounded-2xl shadow-lg overflow-hidden bg-white">
+                <img alt="screenshot" src="https://images.unsplash.com/photo-1605902711622-cfb43c44367e?q=80&w=1200&auto=format&fit=crop&ixlib=rb-4.0.3&s=placeholder" className="w-full h-64 object-cover" />
+                <div className="p-6">
+                  <h3 className="font-semibold">آخر مشروع: لعبة تدريبية</h3>
+                  <p className="mt-2 text-sm text-gray-600">وصف قصير للمشروع الحالي، الحالة (قيد التطوير/مرن).</p>
+                  <div className="mt-4 flex gap-2">
+                    <span className="px-3 py-1 text-xs bg-gray-100 rounded-full">Unity</span>
+                    <span className="px-3 py-1 text-xs bg-gray-100 rounded-full">2D</span>
+                    <span className="px-3 py-1 text-xs bg-gray-100 rounded-full">Narrative</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* About */}
+        <section id="about" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <h2 className="text-2xl font-bold">عن فيكسور</h2>
+          <p className="mt-4 text-gray-700">فيكسور استوديو مستقِل يركز على ألعاب قصصية عميقة تمزج الدراما، السياسة، والحرب. هدفنا نطلع ألعاب تخلي اللاعب يفكر ويحس. نبدأ بسلسلة من ألعاب صغيرة لبناء الخبرة، ثم نشتغل على مشروع "Big Bang" الاحترافي.</p>
+
+          <div className="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="p-4 bg-white rounded-lg shadow-sm">
+              <h4 className="font-semibold">الرؤية</h4>
+              <p className="mt-2 text-sm text-gray-600">ألعاب ذات طابع بالغ التأثير والعمق العاطفي.</p>
+            </div>
+            <div className="p-4 bg-white rounded-lg shadow-sm">
+              <h4 className="font-semibold">الهدف</h4>
+              <p className="mt-2 text-sm text-gray-600">إصدار 15-20 لعبة صغيرة خلال 2-3 سنوات ثم إطلاق "Big Bang".</p>
+            </div>
+            <div className="p-4 bg-white rounded-lg shadow-sm">
+              <h4 className="font-semibold">القيم</h4>
+              <p className="mt-2 text-sm text-gray-600">جودة سردية، تصميم متقن، إستقلالية فنية.</p>
+            </div>
+          </div>
+        </section>
+
+        {/* Features */}
+        <section id="features" className="bg-white border-t">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+            <h2 className="text-2xl font-bold">مزايا وماذا نقدّم</h2>
+            <div className="mt-8 grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="p-6 bg-gray-50 rounded-lg">
+                <h3 className="font-semibold">عرض المشروع</h3>
+                <p className="mt-2 text-sm text-gray-600">صفحات لكل لعبة، صور، فيديوهات، ووثائق التصميم (GDD/Narrative).</p>
+              </div>
+              <div className="p-6 bg-gray-50 rounded-lg">
+                <h3 className="font-semibold">خدمات</h3>
+                <p className="mt-2 text-sm text-gray-600">توظيف مستقل، شراكات، واستشارات تطوير قصصي.</p>
+              </div>
+              <div className="p-6 bg-gray-50 rounded-lg">
+                <h3 className="font-semibold">متجر</h3>
+                <p className="mt-2 text-sm text-gray-600">بيع ألعاب مستقِلة أو نسخ تجريبية بسعر رمزي.</p>
+              </div>
+              <div className="p-6 bg-gray-50 rounded-lg">
+                <h3 className="font-semibold">التواصل</h3>
+                <p className="mt-2 text-sm text-gray-600">نموذج تواصل سريع واشتراك بريد لإرسال تحديثات التطوير.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Team */}
+        <section id="team" className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+          <h2 className="text-2xl font-bold">الفريق</h2>
+          <p className="mt-4 text-gray-700">حالياً الفريق صغير: مبرمج ورسـام، نوسع عبر مستقلين حسب الحاجة.</p>
+
+          <div className="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-6">
+            <div className="p-6 bg-white rounded-lg shadow-sm flex items-center gap-4">
+              <div className="w-16 h-16 rounded-md bg-gray-100 flex items-center justify-center text-xl">Z</div>
+              <div>
+                <div className="font-semibold">زياد — مبرمج</div>
+                <div className="text-sm text-gray-600">قائد المشروع، مطور Unity.</div>
+              </div>
+            </div>
+
+            <div className="p-6 bg-white rounded-lg shadow-sm flex items-center gap-4">
+              <div className="w-16 h-16 rounded-md bg-gray-100 flex items-center justify-center text-xl">N</div>
+              <div>
+                <div className="font-semibold">ناصر — رسـام</div>
+                <div className="text-sm text-gray-600">رسوم والشخصيات والخلفيات.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Contact */}
+        <section id="contact" className="bg-indigo-600 text-white py-12">
+          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-2xl font-bold">تواصل معانا</h2>
+            <p className="mt-2 text-sm opacity-90">بعث لنا رسالة مباشرة أو ارسل بريد على: contact@vexor.studio</p>
+
+            <div className="mt-6 grid grid-cols-1 md:grid-cols-2 gap-6">
+              <div className="p-4 bg-white/10 rounded-lg">
+                <h4 className="font-semibold">سجل للاختبارات</h4>
+                <p className="text-sm mt-2 opacity-90">سجل لإختبارات الـAlpha والـBeta ونسألك بس معلومات بسيطة.</p>
+                <a href="mailto:contact@vexor.studio?subject=تسجيل%20Beta" className="mt-4 inline-block px-4 py-2 bg-white text-indigo-600 rounded-lg font-semibold">سجل الآن</a>
+              </div>
+
+              <form className="p-4 bg-white/10 rounded-lg" onSubmit={(e) => e.preventDefault()}>
+                <label className="block text-sm">اسمك</label>
+                <input className="mt-1 w-full rounded-md p-2 text-gray-900" placeholder="الاسم" />
+                <label className="block mt-3 text-sm">رسالتك</label>
+                <textarea className="mt-1 w-full rounded-md p-2 text-gray-900" placeholder="ايش حاب تقول؟"></textarea>
+                <div className="mt-4">
+                  <button className="px-4 py-2 rounded-lg bg-white text-indigo-600 font-semibold">ارسل</button>
+                </div>
+              </form>
+            </div>
+
+            <p className="mt-6 text-sm opacity-90">عنوان الاختصارات: Twitter / Discord / GitHub — اضف روابطك لو تحب.</p>
+          </div>
+        </section>
+
+        {/* Footer */}
+        <footer className="bg-gray-100 py-8">
+          <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-sm text-gray-600">
+            <div className="flex flex-col md:flex-row items-center justify-between gap-4">
+              <div>© {new Date().getFullYear()} VEXOR. كل الحقوق محفوظة.</div>
+              <div className="flex gap-4">
+                <a href="#">Terms</a>
+                <a href="#">Privacy</a>
+              </div>
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+  );
+}
